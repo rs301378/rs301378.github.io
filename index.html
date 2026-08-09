@@ -1,350 +1,379 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>Rohit Sharma Portfolio</title>
-	<link rel="icon" href="https://www.flaticon.com/svg/vstatic/svg/1716/1716454.svg?token=exp=1616049743~hmac=4114044828549a84182e34b2f77e692f">
-	<link rel="stylesheet" type="text/css" href="style.css">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-
+<meta charset="UTF-8">
+<title>Rohit Sharma — Data Engineer</title>
+<meta name="description" content="Rohit Sharma — Data Engineer building large-scale batch pipelines across Azure, GCP and Databricks.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='4' fill='%230B1520'/><path d='M3 12h4l2-6 4 12 2-6h6' stroke='%23F2A65A' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Header -->
+<div class="grid-overlay" aria-hidden="true"></div>
 
-<header class="header">
-	<div class="container" >
-		<div class="row">
-			<div class="logo">
-				<a href="#">Portfolio</a>
-			</div>
-			<input type="checkbox" id="nav_check">
-			<label for="nav_check" class="nav-toggler">
-				<span></span>
-			</label>
-			<nav class="nav">
-				<ul>
-					<li><a href="#home">home</a></li>
-					<li><a href="#why_us">why me?</a></li>
-					<li><a href="#courses">Publications</a></li>
-					<!-- <li><a href="#reviews">recommendations</a></li> -->
-					<li><a href="#contact">Projects</a></li>
-					<li><a href="#footer">contact</a></li>
-				</ul>
-			</nav>
-		</div>
-	</div>
-	
+<!-- Nav -->
+<header class="site-header">
+  <div class="wrap header-row">
+    <a href="#top" class="brand">
+      <span class="brand-mark">RS</span>
+      <span class="brand-name">Rohit&nbsp;Sharma</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+    <label for="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+      <span></span>
+    </label>
+    <nav class="site-nav">
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#projects">Projects</a>
+      <a href="#publication">Research</a>
+      <a href="#contact">Contact</a>
+      <a href="Rohit_Sharma_Resume.pdf" class="nav-cta" target="_blank" rel="noopener">Resume ↗</a>
+      <button class="theme-toggle" id="theme-toggle" type="button">☾ dark</button>
+    </nav>
+  </div>
 </header>
 
-<!-- Home Section -->
+<main id="top">
 
-<section class="home-section" id="home">
-	<div class="container">
-		<div class="row h-100 align-items-center align-content-center ">
-			<div class="home-text">
-				<h1>Hello! I'm <span><br>Rohit Sharma</span></h1>
-				<h2>Data Engineer @Concentrix</h2>
-				<a href="#why_us" class="btn btn-1">know more</a>
-			</div>
-			<div class="home-img">
-				<div class="home-img-inner">
-					<div class="home-course">
-						<div class="home-course-item">Python</div>
-						<div class="home-course-item">Git</div>
-						<div class="home-course-item"></div>
-						<div class="home-course-item">Azure</div>
-					</div>
-					<img src="img/rs.png" alt="home-img">
-				</div>
-			</div>
-		</div>
-	</div>
-	
+  <!-- Hero -->
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span>Pune, India — Open to remote &amp; hybrid</p>
+      <h1>I build the pipelines that hold up<br> after the demo is over</h1>
+      <p class="hero-sub">Data Engineer with 4+ years turning messy, multi-source data into batch pipelines that
+        run on schedule — across Azure, GCP and Databricks.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">See the work</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>4+</dt><dd>years in production data engineering</dd></div>
+        <div><dt>4</dt><dd>platforms — Azure · GCP · Databricks · Hive</dd></div>
+        <div><dt>1</dt><dd>peer-reviewed publication, Scopus-indexed</dd></div>
+      </dl>
+    </div>
+
+    <div class="hero-diagram" role="img" aria-label="Airflow-style DAG diagram: SQL, API and file extracts flow into schema validation, then a Spark transform stage, which branches into loading a warehouse and exporting a report">
+      <div class="dag-toolbar">
+        <span class="dag-id">DAG: batch_pipeline</span>
+        <span class="dag-meta">schedule <b>@daily</b></span>
+        <span class="dag-meta dag-status">● success</span>
+      </div>
+      <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" class="dag-svg">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" class="dag-arrowhead"/>
+          </marker>
+        </defs>
+
+        <!-- edges -->
+        <path class="dag-edge" marker-end="url(#arrow)" d="M120,40 C150,40 150,175 190,175" />
+        <path class="dag-edge" marker-end="url(#arrow)" d="M120,175 L190,175" />
+        <path class="dag-edge" marker-end="url(#arrow)" d="M120,310 C150,310 150,175 190,175" />
+        <path class="dag-edge" marker-end="url(#arrow)" d="M300,175 L360,175" />
+        <path class="dag-edge" marker-end="url(#arrow)" d="M470,175 C510,175 510,80 550,80" />
+        <path class="dag-edge" marker-end="url(#arrow)" d="M470,175 C510,175 510,270 550,270" />
+
+        <!-- extract nodes -->
+        <g class="dag-node">
+          <rect x="10" y="15" width="110" height="50" rx="5"/>
+          <circle class="dag-check" cx="108" cy="25" r="4"/>
+          <text x="20" y="38" class="dag-title">extract_sql</text>
+          <text x="20" y="54" class="dag-sub">SQL warehouse</text>
+        </g>
+        <g class="dag-node">
+          <rect x="10" y="150" width="110" height="50" rx="5"/>
+          <circle class="dag-check" cx="108" cy="160" r="4"/>
+          <text x="20" y="173" class="dag-title">extract_api</text>
+          <text x="20" y="189" class="dag-sub">REST endpoints</text>
+        </g>
+        <g class="dag-node">
+          <rect x="10" y="285" width="110" height="50" rx="5"/>
+          <circle class="dag-check" cx="108" cy="295" r="4"/>
+          <text x="20" y="308" class="dag-title">extract_files</text>
+          <text x="20" y="324" class="dag-sub">Object storage</text>
+        </g>
+
+        <!-- validate -->
+        <g class="dag-node dag-node-wide">
+          <rect x="190" y="150" width="110" height="50" rx="5"/>
+          <circle class="dag-check" cx="288" cy="160" r="4"/>
+          <text x="200" y="173" class="dag-title">validate_schema</text>
+          <text x="200" y="189" class="dag-sub">great_expectations</text>
+        </g>
+
+        <!-- transform -->
+        <g class="dag-node dag-node-main">
+          <rect x="360" y="145" width="110" height="60" rx="6"/>
+          <circle class="dag-check" cx="458" cy="157" r="4"/>
+          <text x="370" y="172" class="dag-title">transform_spark</text>
+          <text x="370" y="188" class="dag-sub">PySpark · dbt</text>
+        </g>
+
+        <!-- branch -->
+        <g class="dag-node">
+          <rect x="550" y="55" width="110" height="50" rx="5"/>
+          <circle class="dag-check" cx="648" cy="65" r="4"/>
+          <text x="560" y="78" class="dag-title">load_warehouse</text>
+          <text x="560" y="94" class="dag-sub">Databricks catalog</text>
+        </g>
+        <g class="dag-node">
+          <rect x="550" y="245" width="110" height="50" rx="5"/>
+          <circle class="dag-check" cx="648" cy="255" r="4"/>
+          <text x="560" y="268" class="dag-title">export_report</text>
+          <text x="560" y="284" class="dag-sub">Serving layer</text>
+        </g>
+
+        <text x="640" y="345" class="dag-duration">avg runtime 8m42s · 7/7 tasks passed</text>
+      </svg>
+      <p class="diagram-caption">// this is roughly how the pipeline actually runs</p>
+    </div>
+  </section>
+
+  <!-- Work / Experience -->
+  <section id="work" class="section wrap">
+    <h2 class="section-head">Work</h2>
+
+    <ol class="timeline">
+      <li class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-date">May 2026 — Present</span>
+          <span class="tl-loc">Pune, India</span>
+        </div>
+        <div class="tl-body">
+          <h3>Data Engineer <span class="tl-co">· Syngenta</span></h3>
+          <ul>
+            <li>Migrating enterprise data tables from Amazon Redshift to Databricks Unity Catalog to modernize the data platform.</li>
+          </ul>
+          <ul>
+            <li>Implementing PII tokenization for sensitive data fields in Databricks using Skyflow, strengthening data privacy and regulatory compliance posture.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-date">Dec 2023 — May 2026</span>
+          <span class="tl-loc">Gurgaon, India</span>
+        </div>
+        <div class="tl-body">
+          <h3>Data Engineer <span class="tl-co">· Concentrix</span></h3>
+          <ul>
+            <li>Migrating legacy pipelines off Azure and Pentaho onto GCP with Apache Spark, for better scalability, performance and cost.</li>
+            <li>Built CI/CD for data engineering projects using GitLab and dbt.</li>
+            <li>Synced Unity Catalog with Hive Metastore so tables stay visible inside the Dremio Hive catalog.</li>
+            <li>Built end-to-end batch pipelines in PySpark, SQL and Python to consolidate multi-source data.</li>
+            <li>Replaced a manual, repetitive workflow with an RPA solution built on Selenium.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-date">Sep 2022 — Nov 2023</span>
+          <span class="tl-loc">Gurgaon, India</span>
+        </div>
+        <div class="tl-body">
+          <h3>Associate Data Engineer <span class="tl-co">· WebHelp</span></h3>
+          <ul>
+            <li>Monitored and analyzed Azure Data Factory pipelines in production.</li>
+            <li>Led the migration of a reporting application's pipelines to a newer version via Azure DevOps.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-date">Aug 2021 — Sep 2022</span>
+          <span class="tl-loc">Ropar, India</span>
+        </div>
+        <div class="tl-body">
+          <h3>Project Associate <span class="tl-co">· IIT Ropar</span></h3>
+          <ul>
+            <li>Built a custom Yocto Linux image for streamlined software updates.</li>
+            <li>Implemented OTA updates at the application and system level with Mender, saving 100+ hours of manual effort.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item">
+        <div class="tl-meta">
+          <span class="tl-date">Dec 2020 — Jun 2021</span>
+          <span class="tl-loc">Mandi, India</span>
+        </div>
+        <div class="tl-body">
+          <h3>Project Associate <span class="tl-co">· IIT Mandi</span></h3>
+          <ul>
+            <li>Interpolated weather data from a 1° to 0.5° grid to sharpen a prediction model's accuracy.</li>
+            <li>Cleaned farmer crop data in Excel to improve prediction quality shown to end users.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- Stack -->
+  <section id="stack" class="section wrap">
+    <h2 class="section-head">Stack</h2>
+    <div class="stack-grid">
+      <div class="stack-card">
+        <h3>Cloud &amp; Orchestration</h3>
+        <div class="chips"><span>Databricks</span><span>ADLS</span><span>ADF</span><span>Cloud Storage</span><span>Composer</span><span>DataProc</span><span>Airflow</span></div>
+      </div>
+      <div class="stack-card">
+        <h3>Big Data</h3>
+        <div class="chips"><span>Spark</span><span>PySpark</span><span>Spark SQL</span></div>
+      </div>
+      <div class="stack-card">
+        <h3>Languages</h3>
+        <div class="chips"><span>Python</span><span>SQL</span></div>
+      </div>
+      <div class="stack-card">
+        <h3>Engineering</h3>
+        <div class="chips"><span>Azure DevOps</span><span>Git</span><span>Data Modeling</span><span>ETL/ELT</span></div>
+      </div>
+      <div class="stack-card">
+        <h3>Also using</h3>
+        <div class="chips"><span>dbt</span><span>Flask</span><span>Jira</span><span>Confluence</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <!-- <section id="projects" class="section wrap">
+    <h2 class="section-head">Projects</h2>
+    <div class="project-grid">
+
+      <a class="project-card" href="https://github.com/rs301378/Car-Price-Predictions" target="_blank" rel="noopener">
+        <span class="project-tag">ML</span>
+        <h3>Car Price Predictions</h3>
+        <p>Regression model estimating used-car prices from listing data.</p>
+        <span class="project-link">View repo ↗</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/rs301378/WebScraper-for-text-review" target="_blank" rel="noopener">
+        <span class="project-tag">Python</span>
+        <h3>Web Scraper for Text Reviews</h3>
+        <p>Scrapes and structures review text for downstream analysis.</p>
+        <span class="project-link">View repo ↗</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/rs301378/HackerEarth-Machine-Learning-challenge---Calculate-the-severity-of-an-airplane-accident" target="_blank" rel="noopener">
+        <span class="project-tag">ML</span>
+        <h3>Airplane Accident Severity</h3>
+        <p>HackerEarth challenge: classifying accident severity from flight data.</p>
+        <span class="project-link">View repo ↗</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/rs301378/Class_balancing" target="_blank" rel="noopener">
+        <span class="project-tag">ML</span>
+        <h3>Class Balancing</h3>
+        <p>Techniques for handling imbalanced classes in classification tasks.</p>
+        <span class="project-link">View repo ↗</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/rs301378/Image-extraction-from-video-using-OpenCV" target="_blank" rel="noopener">
+        <span class="project-tag">CV</span>
+        <h3>Video Frame Extraction</h3>
+        <p>Extracts image frames from video using OpenCV.</p>
+        <span class="project-link">View repo ↗</span>
+      </a>
+
+      <a class="project-card" href="https://github.com/rs301378/SUV_prediction" target="_blank" rel="noopener">
+        <span class="project-tag">ML</span>
+        <h3>SUV Purchase Prediction</h3>
+        <p>Classification model predicting SUV purchase likelihood.</p>
+        <span class="project-link">View repo ↗</span>
+      </a>
+    </div>
+    <p class="more-link">For everything else, see <a href="https://github.com/rs301378" target="_blank" rel="noopener">github.com/rs301378 ↗</a></p>
+  </section> -->
+
+  <!-- Publication -->
+  <section id="publication" class="section wrap">
+    <h2 class="section-head">Research</h2>
+    <div class="pub-card">
+      <span class="pub-tag">Scopus-indexed</span>
+      <h3>Optimized ensemble machine learning framework for high dimensional imbalanced bioassays</h3>
+      <p class="pub-meta">Sharma, R., Hooda, N. (2019) — <em>Revue d'Intelligence Artificielle</em>, Vol. 33, No. 5, pp. 387–392.</p>
+      <a href="http://www.iieta.org/journals/ria/paper/10.18280/ria.330509" target="_blank" rel="noopener" class="project-link">Read the paper ↗</a>
+    </div>
+  </section>
+
+<!-- Education -->
+ <section id="education" class="section wrap">
+    <h2 class="section-head">Education</h2>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <span class="tl-date">Aug 2018 — Jun 2020</span>
+        <h3>M.E., Computer Science &amp; Engineering</h3>
+        <p class="tl-loc">Chandigarh University, Mohali, India</p>
+        <p class="edu-thesis">Thesis: Optimized ensemble machine learning framework for high dimensional imbalanced bioassays.</p>
+      </div>
+      <div class="edu-card">
+        <span class="tl-date">Aug 2013 — May 2017</span>
+        <h3>B.Tech, Computer Science &amp; Engineering</h3>
+        <p class="tl-loc">Career Point University, Hamirpur, India</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+<section id="contact" class="section wrap contact-section">
+  <h2 class="section-head">Contact</h2>       
+
+  <div class="contact-hero">
+    <div class="contact-left">
+      <p class="contact-eyebrow">// let's build something</p>
+      <h3 class="contact-statement">Migrating a legacy pipeline, standing up a lakehouse, or just want to talk
+        Spark and Databricks? <br> My inbox is open.</h3>
+    </div>
+
+    <div class="contact-pills">
+      <button class="contact-item contact-pill" type="button" data-copy="rs301378@gmail.com" data-label="Email">
+        <span class="pill-icon pill-icon-amber">✉</span>
+        <span class="pill-text">rs301378@gmail.com</span>
+      </button>
+
+      <button class="contact-item contact-pill" type="button" data-copy="+91 98052 15402" data-label="Phone">
+        <span class="pill-icon pill-icon-cyan">☎</span>
+        <span class="pill-text">+91 98052 15402</span>
+      </button>
+
+      <a class="contact-item contact-pill" href="https://www.linkedin.com/in/rohit-sharma3/" target="_blank" rel="noopener">
+        <span class="pill-icon">in</span>
+        <span class="pill-text">LinkedIn</span>
+      </a>
+
+      <a class="contact-item contact-pill" href="https://github.com/rs301378" target="_blank" rel="noopener">
+        <span class="pill-icon">&lt;/&gt;</span>
+        <span class="pill-text">GitHub</span>
+      </a>
+    </div>
+
+    <div class="contact-meta">
+
+      <span>Pune, India · IST (UTC+5:30)</span>
+      <span>~ 24h response time</span>
+  
+    </div>
+  </div>
 </section>
 
-<!-- Why us section  -->
+</main>
 
-
-<section class="why-us-section  sec-padding" id="why_us">
-	<div class="container">
-		<div class="row">
-			<div class="section-title">
-				<h2> why <span> me ? </span></h2>
-			</div>
-		</div>
-		<div class="row">
-			<div class="why-us-item">
-				<div class="icon">
-					<i class="fa fa-thumb-tack" aria-hidden="true"></i>
-				</div>
-				<h3>exceptional results</h3>
-				<p>I possess a combination of skills and experience that makes me stand out. Hiring me will make your life colourful & easier.</p>
-				
-			</div>
-
-
-			<div class="why-us-item">
-				<div class="icon">
-					<i class="fa fa-paint-brush" aria-hidden="true"></i>
-				</div>
-				<h3>creative</h3>
-				<p>I communicate ideas to inspire and inform consumers and I ensure that the designs accurately reflect the desired message.</p>
-				
-			</div>
-
-
-			<div class="why-us-item">
-				<div class="icon">
-					<i class="fa fa-laptop" aria-hidden="true"></i>
-				</div>
-				<h3>engeretic and attentive</h3>
-				<p> I incorporate changes recommended by the clients into the final output and Advise clients on strategies to reach a particular audience.</p>
-				
-			</div>
-		</div>
-	</div>
-</section>
-
-
-<!-- Publications -->
-
-<section class="courses-section sec sec-padding" id="courses">
-<div class="container">
-		<div class="row">
-			<div class="section-title">
-				<h2> <span> publications </span></h2>
-			</div>
-		</div>
-		<div class="row">
-			<div class="course-item">
-
-					<div class="course-img">
-						<a href="http://www.iieta.org/journals/ria/paper/10.18280/ria.330509">
-						<img src="img/post.png" style="width: 300px; height: 200px padding: 0px;">
-						</a>
-					</div>
-					<div class="course-info">
-						<h3>Bioassays</h3>
-					</div>
-				
-			</div>
-
-<!--
-			<div class="course-item">
-
-					<div class="course-img">
-						<img src="img/fly.png" style="width: 300px; height: 300px; padding: 0px;">
-					</div>
-					<div class="course-info">
-						<h3>Flyers and Business cards</h3>
-					</div>
-				
-			</div>
-
-			<div class="course-item">
-			
-					<div class="course-img">
-						<img src="img/info.png" style="width: 300px; height: 200px padding: 0px;">
-					</div>
-					<div class="course-info">
-						<h3>Infogrpahics and Thumbnails</h3>
-					</div>
-				
-			</div>
-
-
-			<div class="course-item">
-			
-					<div class="course-img">
-						<img src="img/certi.png" style="width: 300px; height: 200px padding: 0px;">
-					</div>
-					<div class="course-info">
-						<h3>Certificates and T-shirt design</h3>
-					</div>
-				
-			</div> -->
-
-
-		</div>
-	</div>
-</section>
-
-
-<!-- Work exp -->
-<section class="fun-facts-section sec-padding">
-	<div class="container">
-		<div class="row">
-			<div class="section-title">
-				<h2>Work <span>Experience</span></h2>
-			</div>
-		</div>
-		<div class="row">
-			<div class="fun-facts-img">
-				<img src="img/rs1.png">
-			</div>
-				<div class="fun-facts-items">
-					<div class="row">
-						<div class="fun-facts-item">
-							<h3>2.5</h3>
-							<p>Currently working at Concentrix as a Data Engineer</p>
-						</div>
-
-						<div class="fun-facts-item">
-							<h3>1+</h3>
-							<p>Non-Profit-Organizations</p>
-						</div>
-
-						<div class="fun-facts-item">
-							<h3>1+</h3>
-							<p>Working with Microsoft Azure, GCP, Databricks</p>
-						</div>
-
-						<div class="fun-facts-item">
-							<h3>More <a href="https://www.linkedin.com/in/rohit-sharma-52b369158/"><i class="fa fa-linkedin-square" aria-hidden="true" style="color: var(--main-color);"></i></a> </h3>
-							<p>Check more on Linkedin </p>
-						</div>
-					</div>
-					
-				</div>
-			
-		</div>
-	</div>
-</section>
-
-<!-- Reviews -->
-<!--
-<section class="reviews-section  sec-padding" id="reviews">
-	<div class="container">
-		<div class="row">
-			<div class="section-title">
-				<h2> My <span> recommendations </span></h2>
-			</div>
-		</div>
-		<div class="row">
-			<div class="review-item">
-				<img src="img/boy.png">
-				<p> <i class="fa fa-quote-left" aria-hidden="true"></i> Chetna is very proficient in her design skills and innovative thinking capabilities makes her ever better from others. Keep working on things untill they gets perfect and her team working abilities are also key points. <i class="fa fa-quote-right" aria-hidden="true"></i></p>
-				<h3>utkarsh srivastava</h3>
-				<span>graphic designer</span>
-			</div>
-
-
-			<div class="review-item">
-				<img src="img/girl.png">
-				<p> <i class="fa fa-quote-left" aria-hidden="true"></i> Chetna is very passionate about her Graphic designing skills. She is very innovative and creative person. She is a calm minded person who takes her responsibilities seriously and completes them before time.<i class="fa fa-quote-right" aria-hidden="true"></i></p>
-				<h3>divya munot</h3>
-				<span>COO coding club</span>
-			</div>
-
-			<div class="review-item">
-				<img src="img/boy.png">
-				<p> <i class="fa fa-quote-left" aria-hidden="true"></i>Chetna is really hardworking and will never compromise on her work. Her creativity and fun nature makes it awesome to work with her. She really motivates others around her to work harder. Her positive and fun nature will definitely help her in her future endeavors. <i class="fa fa-quote-right" aria-hidden="true"></i></p>
-				<h3>shreshth kapoor</h3>
-				<span>student</span>
-			</div>
-
-			<div class="review-item">
-				<img src="img/girl.png">
-				<p> <i class="fa fa-quote-left" aria-hidden="true"></i> Chetna is an ingenious girl. She is amazing with graphic designing. Also, she knows when to be calm and when to be tough according to the situation which makes her different. Keep up your good work and stay positive like this. <i class="fa fa-quote-right" aria-hidden="true"></i></p>
-				<h3>sakshi sharma</h3>
-				<span>student</span>
-			</div>
-		</div>
-	</div>
-</section>
--->
-<!-- Jquery section -->
-<!-- Projects -->
-
-<section class="why-us-section  sec-padding" id="contact">
-	<div class="container">
-		<div class="row">
-			<div class="section-title">
-				<h2> my <span> projects </span></h2>
-			</div>
-		</div>
-
-		<div class="row">
-			<div class="design-item">
-				<a href="https://github.com/rs301378/Car-Price-Predictions" target='_blank'>
-				<img src="img/car_price.png" class="design-img" style="width: 300px; height: 300px;">
-				</a>
-			</div>
-		
-			<div class="design-item">
-				<a href="https://github.com/rs301378/WebScraper-for-text-review" target='_blank'>
-				<img src="img/web_scrapper.png" class="design-img" style="width: 300px; height: 300px;">
-			</a>
-			</div>
-			<div class="design-item">
-				<a href="https://github.com/rs301378/HackerEarth-Machine-Learning-challenge---Calculate-the-severity-of-an-airplane-accident"  target='_blank'>
-				<img src="img/hackerearth.png" class="design-img" style="width: 300px; height: 300px;">
-			</a>
-			</div>
-			<div class="design-item">
-				<a href="https://github.com/rs301378/Class_balancing" target='_blank'>
-				<img src="img/class_balancing.png" class="design-img" style="width: 300px; height: 300px;">
-			</a>
-			</div>
-			<div class="design-item">
-				<a href="https://github.com/rs301378/Image-extraction-from-video-using-OpenCV" target='_blank'>
-				<img src="img/img_extrct.png" class="design-img" style="width: 300px; height: 300px;">
-			</a>
-			</div>
-			<div class="design-item">
-				<a href="https://github.com/rs301378/SUV_prediction" target='_blank'> 
-				<img src="img/suv.png" class="design-img" style="width: 300px; height: 300px;">
-				</a>
-			</div>
-			<p>For more check on <a href="https://github.com/rs301378"  target='_blank'>Github</a></p>
-	</div>
-</section>
-
-
-<!-- Footer -->
-<footer class="footer" id="footer">
-	<div class="container">
-		<div class="row">
-			<div class="footer-item footer-about">
-				<h2>about me</h2>
-				<p>I am a highly motivated person, who loves new challenges and completes them within the deadline. </p>
-				<div class="social-links">
-					
-					<a href="https://www.linkedin.com/in/rohit-sharma-52b369158/"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a>
-					<a href="https://github.com/rs301378"><i class="fa fa-github" aria-hidden="true"></i></a>
-					<a href="mailto:rs301378@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i></a>
-					<a href="tel:9805215402"><i class="fa fa-phone" aria-hidden="true"></i></a>
-
-
-				</div>
-			</div>
-
-			<div class="footer-item footer-quick-links">
-				<h2>quick links</h2>
-				<ul>
-				<li><a href="#why_us">Why me</a></li>
-				<li><a href="#courses">Publications</a></li>
-				<!--<li><a href="#reviews">Projects</a></li>-->
-				<li><a href="#contact">Projects</a></li>
-				</ul>
-			</div>
-
-			<div class="footer-item footer-contact">
-				<h2>contact me</h2>
-				<p><i class="fa fa-map-marker" aria-hidden="true"></i> Himachal Pradesh, India</p>
-				<p><i class="fa fa-envelope" aria-hidden="true"></i> rs301378@gmail.com</p>
-				<p><i class="fa fa-phone" aria-hidden="true"></i> +91 9805215402</p>
-			</div>
-
-			<div class="footer-item footer-more">
-				<h2>© Rohit Sharma 2024 <hr><br> Made with ❤️ India</h2>
-				<a href="https://www.teacheron.com/tutor-profile/2ceA?r=2ceA" target="_blank" style="display: inline-block;">
-				<img src="https://www.teacheron.com/resources/assets/img/badges/viewMyProfile.png" style="width: 160px !important; height: 68px !important"></a>
-			</div>
-		</div>
-	</div>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>© <span id="year"></span> Rohit Sharma</span>
+    <span class="footer-note">Made with ❤️ India</span>
+  </div>
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>
